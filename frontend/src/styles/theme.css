@@ -1,0 +1,72 @@
+/* ============================================
+   PeerDrop Theme System
+   Dark & Light colour tokens via CSS custom properties
+   ============================================ */
+
+/* --- Dark Theme (Default) --- */
+[data-theme="dark"] {
+  --bg-primary: #0D1B2A;
+  --bg-secondary: #1B2838;
+  --bg-tertiary: #243447;
+  --bg-glass: rgba(27, 40, 56, 0.7);
+  --bg-glass-border: rgba(0, 180, 216, 0.15);
+
+  --text-primary: #E0E1DD;
+  --text-secondary: #A8AAAD;
+  --text-muted: #6C757D;
+
+  --accent: #00B4D8;
+  --accent-hover: #00D4FF;
+  --accent-rgb: 0, 180, 216;
+  --accent-glow: rgba(0, 180, 216, 0.25);
+  --accent-subtle: rgba(0, 180, 216, 0.08);
+
+  --border-color: rgba(224, 225, 221, 0.1);
+  --border-light: rgba(224, 225, 221, 0.05);
+
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 4px 20px rgba(0, 0, 0, 0.4);
+  --shadow-lg: 0 8px 40px rgba(0, 0, 0, 0.5);
+  --shadow-glow: 0 0 30px rgba(0, 180, 216, 0.15);
+
+  --success: #2DD4BF;
+  --error: #F87171;
+  --warning: #FBBF24;
+
+  --gradient-accent: linear-gradient(135deg, #00B4D8, #0077B6);
+  --gradient-bg: linear-gradient(180deg, #0D1B2A 0%, #1B2838 100%);
+}
+
+/* --- Light Theme --- */
+[data-theme="light"] {
+  --bg-primary: #F8F9FA;
+  --bg-secondary: #FFFFFF;
+  --bg-tertiary: #E9ECEF;
+  --bg-glass: rgba(255, 255, 255, 0.8);
+  --bg-glass-border: rgba(0, 119, 182, 0.15);
+
+  --text-primary: #212529;
+  --text-secondary: #6C757D;
+  --text-muted: #ADB5BD;
+
+  --accent: #0077B6;
+  --accent-hover: #005F8A;
+  --accent-rgb: 0, 119, 182;
+  --accent-glow: rgba(0, 119, 182, 0.2);
+  --accent-subtle: rgba(0, 119, 182, 0.06);
+
+  --border-color: rgba(33, 37, 41, 0.1);
+  --border-light: rgba(33, 37, 41, 0.05);
+
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.06);
+  --shadow-md: 0 4px 20px rgba(0, 0, 0, 0.08);
+  --shadow-lg: 0 8px 40px rgba(0, 0, 0, 0.1);
+  --shadow-glow: 0 0 30px rgba(0, 119, 182, 0.1);
+
+  --success: #059669;
+  --error: #DC2626;
+  --warning: #D97706;
+
+  --gradient-accent: linear-gradient(135deg, #0077B6, #005F8A);
+  --gradient-bg: linear-gradient(180deg, #F8F9FA 0%, #E9ECEF 100%);
+}
